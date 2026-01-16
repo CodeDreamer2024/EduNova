@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - EduNova University</title>
+    <link rel="stylesheet" href="stylee.css">
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">  
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <input type="checkbox" id="check">
+        <label for="check">
+          <i  class="fa fa-bars" id="checkbtn"></i>
+          <i  class="fa fa-close" id="cancel"></i>
+        </label>
+        <img src="logo2.jpg" class="logo">
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="home.html #testimonials">Testimonials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="admin-dashboard.html">Admin</a></li>
+          <li> <input type="text" placeholder="Search" required></li>
+        </ul>
+    </nav>
+
+    <!-- Admin Dashboard Container -->
+    <div class="admin-dashboard-container">
+        <!-- Admin Sidebar -->
+        <aside class="admin-sidebar">
+            <div class="admin-profile">
+                <div class="admin-image">
+                    <i class="fa fa-user-circle"></i>
+                </div>
+                <h3>Admin Panel</h3>
+                <p class="admin-role">System Administrator</p>
+            </div>
+
+            <nav class="admin-menu">
+                <ul>
+                    <li class="active">
+                        <a href="#overview">
+                            <i class="fa fa-dashboard"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#applications">
+                            <i class="fa fa-file-text"></i>
+                            <span>Applications</span>
+                            <span class="badge">24</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#students">
+                            <i class="fa fa-users"></i>
+                            <span>Students</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#faculty">
+                            <i class="fa fa-graduation-cap"></i>
+                            <span>Faculty</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#courses-mgmt">
+                            <i class="fa fa-book"></i>
+                            <span>Courses</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#admissions">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Admissions</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#payments">
+                            <i class="fa fa-money"></i>
+                            <span>Payments</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#reports">
+                            <i class="fa fa-bar-chart"></i>
+                            <span>Reports</span>
+                        </a>
+                    </li>
+                    <!-- <li>
+                        <a href="#settings">
+                            <i class="fa fa-cogs"></i>
+                            <span>Settings</span>
+                        </a>
+                    </li> -->
+                    <li>
+                        <a href="home.html" class="logout">
+                            <i class="fa fa-sign-out"></i>
+                            <span>Logout</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Admin Main Content -->
+        <main class="admin-content">
+            <!-- Header Section -->
+            <div class="admin-header">
+                <div>
+                    <h1>Admin Dashboard</h1>
+                    <p>Welcome back! Here's what's happening today</p>
+                </div>
+                <div class="header-actions">
+                    <button class="notification-btn">
+                        <i class="fa fa-bell"></i>
+                        <span class="notification-count">5</span>
+                    </button>
+                    <button class="add-btn">
+                        <i class="fa fa-plus"></i> Add New
+                    </button>
+                </div>
+            </div>
+
+            <!-- Statistics Cards -->
+            <div class="admin-stats-grid">
+                <div class="admin-stat-card blue">
+                    <div class="stat-content">
+                        <div class="stat-info">
+                            <p>Total Students</p>
+                            <h2>10,247</h2>
+                            <span class="stat-change positive">
+                                <i class="fa fa-arrow-up"></i> 12.5% from last month
+                            </span>
+                        </div>
+                        <div class="stat-icon">
+                            <i class="fa fa-users"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="admin-stat-card green">
+                    <div class="stat-content">
+                        <div class="stat-info">
+                            <p>New Applications</p>
+                            <h2>324</h2>
+                            <span class="stat-change positive">
+                                <i class="fa fa-arrow-up"></i> 8.2% from last week
+                            </span>
+                        </div>
+                        <div class="stat-icon">
+                            <i class="fa fa-file-text"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="admin-stat-card orange">
+                    <div class="stat-content">
+                        <div class="stat-info">
+                            <p>Active Courses</p>
+                            <h2>156</h2>
+                            <span class="stat-change neutral">
+                                <i class="fa fa-minus"></i> No change
+                            </span>
+                        </div>
+                        <div class="stat-icon">
+                            <i class="fa fa-book"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="admin-stat-card purple">
+                    <div class="stat-content">
+                        <div class="stat-info">
+                            <p>Revenue</p>
+                            <h2>₹42.5M</h2>
+                            <span class="stat-change positive">
+                                <i class="fa fa-arrow-up"></i> 15.3% from last month
+                            </span>
+                        </div>
+                        <div class="stat-icon">
+                            <i class="fa fa-inr"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Applications -->
+            <div class="admin-section">
+                <div class="section-title">
+                    <h2>Recent Applications</h2>
+                    <a href="#" class="view-all">View All <i class="fa fa-arrow-right"></i></a>
+                </div>
+
+                <div class="admin-table-container">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Application ID</th>
+                                <th>Student Name</th>
+                                <th>Course</th>
+                                <th>Date Applied</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#APP001</td>
+                                <td>
+                                    <div class="student-info">
+                                        <div class="student-avatar">RS</div>
+                                        <div>
+                                            <strong>Rahul Sharma</strong>
+                                            <small>rahul@email.com</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>B.Tech Computer Science</td>
+                                <td>Jan 14, 2026</td>
+                                <td><span class="status-pill pending">Pending</span></td>
+                                <td>
+                                    <button class="action-icon approve" title="Approve">
+                                        <i class="fa fa-check"></i>
+                                    </button>
+                                    <button class="action-icon view" title="View">
+                                        <i class="fa fa-eye"></i>
+                                    </button>
+                                    <button class="action-icon reject" title="Reject">
+                                        <i class="fa fa-times"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#APP002</td>
+                                <td>
+                                    <div class="student-info">
+                                        <div class="student-avatar">PK</div>
+                                        <div>
+                                            <strong>Priya Kapoor</strong>
+                                            <small>priya@email.com</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>MBA</td>
+                                <td>Jan 14, 2026</td>
+                                <td><span class="status-pill review">Under Review</span></td>
+                                <td>
+                                    <button class="action-icon approve" title="Approve">
+                                        <i class="fa fa-check"></i>
+                                    </button>
+                                    <button class="action-icon view" title="View">
+                                        <i class="fa fa-eye"></i>
+                                    </button>
+                                    <button class="action-icon reject" title="Reject">
+                                        <i class="fa fa-times"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#APP003</td>
+                                <td>
+                                    <div class="student-info">
+                                        <div class="student-avatar">AV</div>
+                                        <div>
+                                            <strong>Amit Verma</strong>
+                                            <small>amit@email.com</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>M.Tech Data Science</td>
+                                <td>Jan 13, 2026</td>
+                                <td><span class="status-pill approved">Approved</span></td>
+                                <td>
+                                    <button class="action-icon approve" title="Approve">
+                                        <i class="fa fa-check"></i>
+                                    </button>
+                                    <button class="action-icon view" title="View">
+                                        <i class="fa fa-eye"></i>
+                                    </button>
+                                    <button class="action-icon reject" title="Reject">
+                                        <i class="fa fa-times"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#APP004</td>
+                                <td>
+                                    <div class="student-info">
+                                        <div class="student-avatar">SM</div>
+                                        <div>
+                                            <strong>Sneha Mehta</strong>
+                                            <small>sneha@email.com</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>BBA</td>
+                                <td>Jan 13, 2026</td>
+                                <td><span class="status-pill pending">Pending</span></td>
+                                <td>
+                                    <button class="action-icon approve" title="Approve">
+                                        <i class="fa fa-check"></i>
+                                    </button>
+                                    <button class="action-icon view" title="View">
+                                        <i class="fa fa-eye"></i>
+                                    </button>
+                                    <button class="action-icon reject" title="Reject">
+                                        <i class="fa fa-times"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#APP005</td>
+                                <td>
+                                    <div class="student-info">
+                                        <div class="student-avatar">RG</div>
+                                        <div>
+                                            <strong>Rohan Gupta</strong>
+                                            <small>rohan@email.com</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>B.Arch</td>
+                                <td>Jan 12, 2026</td>
+                                <td><span class="status-pill review">Under Review</span></td>
+                                <td>
+                                    <button class="action-icon approve" title="Approve">
+                                        <i class="fa fa-check"></i>
+                                    </button>
+                                    <button class="action-icon view" title="View">
+                                        <i class="fa fa-eye"></i>
+                                    </button>
+                                    <button class="action-icon reject" title="Reject">
+                                        <i class="fa fa-times"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Two Column Layout -->
+            <div class="two-column-grid">
+                <!-- Course Statistics -->
+                <div class="admin-section">
+                    <div class="section-title">
+                        <h2>Course Statistics</h2>
+                    </div>
+                    <div class="course-stats-list">
+                        <div class="course-stat-item">
+                            <div class="course-stat-info">
+                                <h4>Computer Science</h4>
+                                <p>2,450 Students</p>
+                            </div>
+                            <div class="course-stat-bar">
+                                <div class="course-bar-fill" style="width: 85%"></div>
+                            </div>
+                            <span class="course-percentage">85%</span>
+                        </div>
+
+                        <div class="course-stat-item">
+                            <div class="course-stat-info">
+                                <h4>Business Administration</h4>
+                                <p>1,890 Students</p>
+                            </div>
+                            <div class="course-stat-bar">
+                                <div class="course-bar-fill" style="width: 72%"></div>
+                            </div>
+                            <span class="course-percentage">72%</span>
+                        </div>
+
+                        <div class="course-stat-item">
+                            <div class="course-stat-info">
+                                <h4>Engineering</h4>
+                                <p>1,650 Students</p>
+                            </div>
+                            <div class="course-stat-bar">
+                                <div class="course-bar-fill" style="width: 68%"></div>
+                            </div>
+                            <span class="course-percentage">68%</span>
+                        </div>
+
+                        <div class="course-stat-item">
+                            <div class="course-stat-info">
+                                <h4>Data Science</h4>
+                                <p>1,420 Students</p>
+                            </div>
+                            <div class="course-stat-bar">
+                                <div class="course-bar-fill" style="width: 60%"></div>
+                            </div>
+                            <span class="course-percentage">60%</span>
+                        </div>
+
+                        <div class="course-stat-item">
+                            <div class="course-stat-info">
+                                <h4>Design</h4>
+                                <p>980 Students</p>
+                            </div>
+                            <div class="course-stat-bar">
+                                <div class="course-bar-fill" style="width: 45%"></div>
+                            </div>
+                            <span class="course-percentage">45%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activities -->
+                <div class="admin-section">
+                    <div class="section-title">
+                        <h2>Recent Activities</h2>
+                    </div>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon blue">
+                                <i class="fa fa-user-plus"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>New Student Enrolled</h4>
+                                <p>Rahul Sharma enrolled in B.Tech Computer Science</p>
+                                <small>2 hours ago</small>
+                            </div>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-icon green">
+                                <i class="fa fa-check-circle"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>Application Approved</h4>
+                                <p>MBA application #APP002 has been approved</p>
+                                <small>4 hours ago</small>
+                            </div>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-icon orange">
+                                <i class="fa fa-money"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>Payment Received</h4>
+                                <p>₹50,000 received from Priya Kapoor</p>
+                                <small>6 hours ago</small>
+                            </div>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-icon purple">
+                                <i class="fa fa-file-text"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>New Application</h4>
+                                <p>New application submitted for M.Tech Data Science</p>
+                                <small>8 hours ago</small>
+                            </div>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-icon red">
+                                <i class="fa fa-times-circle"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>Application Rejected</h4>
+                                <p>Application #APP015 rejected due to incomplete documents</p>
+                                <small>1 day ago</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="conn">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>User Links</h4>
+                        <ul>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="#">FAQs</a></li>
+                            <li><a href="#">Events</a></li>
+                        </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Activities</h4>
+                        <ul>
+                            <li><a href="#">Become a Teacher</a></li>
+                            <li><a href="#">Maintenance</a></li>
+                            <li><a href="#">Language Packs</a></li>
+                            <li><a href="#">LearnPress</a></li>
+                            <li><a href="#">Release Status</a></li>
+                        </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Recent Courses</h4>
+                        <ul>
+                            <li><a href="#">UI/UX Designer Courses</a></li>
+                            <li><a href="#">PHP Shopify Courses</a></li>
+                            <li><a href="#">Photoshop Web DESIGN</a></li>
+                            <li><a href="#">Sketch Mobile App</a></li>
+                        </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                </div>
+            </div>
+        </div>
+   </footer>
+</body>
+</html>

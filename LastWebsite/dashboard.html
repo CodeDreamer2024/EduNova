@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - EduNova University</title>
+    <link rel="stylesheet" href="stylee.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">  
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <input type="checkbox" id="check">
+        <label for="check">
+          <i  class="fa fa-bars" id="checkbtn"></i>
+          <i  class="fa fa-close" id="cancel"></i>
+        </label>
+        <img src="logo2.jpg" class="logo">
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="home.html #testimonials">Testimonials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li> <input type="text" placeholder="Search Course" required></li>
+        </ul>
+    </nav>
+
+    <!-- Dashboard Container -->
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="dashboard-sidebar">
+            <div class="user-profile">
+                <div class="profile-image">
+                    <i class="fa fa-user-circle"></i>
+                </div>
+                <h3>Rahul Sharma</h3>
+                <p class="user-id">Student ID: EDU2024001</p>
+            </div>
+
+            <nav class="sidebar-menu">
+                <ul>
+                    <li class="active">
+                        <a href="#applications">
+                            <i class="fa fa-file-text"></i>
+                            <span>My Applications</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#enrolled">
+                            <i class="fa fa-book"></i>
+                            <span>Enrolled Courses</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#profile">
+                            <i class="fa fa-user"></i>
+                            <span>Profile</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#documents">
+                            <i class="fa fa-folder"></i>
+                            <span>Documents</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#payments">
+                            <i class="fa fa-credit-card"></i>
+                            <span>Payments</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#settings">
+                            <i class="fa fa-cog"></i>
+                            <span>Settings</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="home.html" class="logout">
+                            <i class="fa fa-sign-out"></i>
+                            <span>Logout</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-content">
+            <!-- Welcome Section -->
+            <div class="welcome-section">
+                <div>
+                    <h1>Welcome Back, Rahul!</h1>
+                    <p>Here's an overview of your applications and progress</p>
+                </div>
+                <button class="new-application-btn" onclick="window.location.href='courses.html'">
+                    <i class="fa fa-plus"></i> New Application
+                </button>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon pending">
+                        <i class="fa fa-clock-o"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>2</h3>
+                        <p>Pending Applications</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon approved">
+                        <i class="fa fa-check-circle"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>1</h3>
+                        <p>Approved</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon review">
+                        <i class="fa fa-search"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>1</h3>
+                        <p>Under Review</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon total">
+                        <i class="fa fa-file-text-o"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>4</h3>
+                        <p>Total Applications</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Applications Section -->
+            <div class="applications-section">
+                <div class="section-header">
+                    <h2>My Course Applications</h2>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" onclick="filterApplications('all')">All</button>
+                        <button class="filter-btn" onclick="filterApplications('pending')">Pending</button>
+                        <button class="filter-btn" onclick="filterApplications('approved')">Approved</button>
+                        <button class="filter-btn" onclick="filterApplications('review')">Under Review</button>
+                    </div>
+                </div>
+
+                <!-- Application Cards -->
+                <div class="applications-list">
+                    <!-- Application 1 - Approved -->
+                    <div class="application-card approved">
+                        <div class="application-header">
+                            <div class="application-icon">
+                                <i class="fa fa-laptop"></i>
+                            </div>
+                            <div class="application-title">
+                                <h3>Bachelor of Computer Science</h3>
+                                <p class="program-type">Undergraduate Program • 4 Years</p>
+                            </div>
+                            <span class="status-badge approved">
+                                <i class="fa fa-check-circle"></i> Approved
+                            </span>
+                        </div>
+
+                        <div class="application-details">
+                            <div class="detail-item">
+                                <i class="fa fa-calendar"></i>
+                                <span>Applied: Jan 5, 2026</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fa fa-hashtag"></i>
+                                <span>App ID: BCS2026001</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fa fa-calendar-check-o"></i>
+                                <span>Start Date: Aug 2026</span>
+                            </div>
+                        </div>
+
+                        <div class="application-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%"></div>
+                            </div>
+                            <p class="progress-text">Application Complete - Admission Confirmed</p>
+                        </div>
+
+                        <div class="application-actions">
+                            <button class="action-btn primary">
+                                <i class="fa fa-eye"></i> View Details
+                            </button>
+                            <button class="action-btn">
+                                <i class="fa fa-download"></i> Download Letter
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Application 2 - Under Review -->
+                    <div class="application-card review">
+                        <div class="application-header">
+                            <div class="application-icon">
+                                <i class="fa fa-briefcase"></i>
+                            </div>
+                            <div class="application-title">
+                                <h3>Master of Business Administration</h3>
+                                <p class="program-type">Graduate Program • 2 Years</p>
+                            </div>
+                            <span class="status-badge review">
+                                <i class="fa fa-search"></i> Under Review
+                            </span>
+                        </div>
+
+                        <div class="application-details">
+                            <div class="detail-item">
+                                <i class="fa fa-calendar"></i>
+                                <span>Applied: Jan 10, 2026</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fa fa-hashtag"></i>
+                                <span>App ID: MBA2026045</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fa fa-calendar-check-o"></i>
+                                <span>Start Date: Aug 2026</span>
+                            </div>
+                        </div>
+
+                        <div class="application-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 70%"></div>
+                            </div>
+                            <p class="progress-text">Documents under verification - Expected response in 5 days</p>
+                        </div>
+
+                        <div class="application-actions">
+                            <button class="action-btn primary">
+                                <i class="fa fa-eye"></i> View Details
+                            </button>
+                            <button class="action-btn">
+                                <i class="fa fa-upload"></i> Upload Documents
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Application 3 - Pending -->
+                    <div class="application-card pending">
+                        <div class="application-header">
+                            <div class="application-icon">
+                                <i class="fa fa-database"></i>
+                            </div>
+                            <div class="application-title">
+                                <h3>Master of Data Science</h3>
+                                <p class="program-type">Graduate Program • 2 Years</p>
+                            </div>
+                            <span class="status-badge pending">
+                                <i class="fa fa-clock-o"></i> Pending
+                            </span>
+                        </div>
+
+                        <div class="application-details">
+                            <div class="detail-item">
+                                <i class="fa fa-calendar"></i>
+                                <span>Applied: Jan 12, 2026</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fa fa-hashtag"></i>
+                                <span>App ID: MDS2026089</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fa fa-calendar-check-o"></i>
+                                <span>Start Date: Aug 2026</span>
+                            </div>
+                        </div>
+
+                        <div class="application-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 40%"></div>
+                            </div>
+                            <p class="progress-text">Payment pending - Complete payment to proceed</p>
+                        </div>
+
+                        <div class="application-actions">
+                            <button class="action-btn primary">
+                                <i class="fa fa-credit-card"></i> Complete Payment
+                            </button>
+                            <button class="action-btn">
+                                <i class="fa fa-eye"></i> View Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Application 4 - Pending -->
+                    <div class="application-card pending">
+                        <div class="application-header">
+                            <div class="application-icon">
+                                <i class="fa fa-shield"></i>
+                            </div>
+                            <div class="application-title">
+                                <h3>Bachelor of Cybersecurity</h3>
+                                <p class="program-type">Undergraduate Program • 4 Years</p>
+                            </div>
+                            <span class="status-badge pending">
+                                <i class="fa fa-clock-o"></i> Pending
+                            </span>
+                        </div>
+
+                        <div class="application-details">
+                            <div class="detail-item">
+                                <i class="fa fa-calendar"></i>
+                                <span>Applied: Jan 13, 2026</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fa fa-hashtag"></i>
+                                <span>App ID: BCS2026102</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fa fa-calendar-check-o"></i>
+                                <span>Start Date: Aug 2026</span>
+                            </div>
+                        </div>
+
+                        <div class="application-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 25%"></div>
+                            </div>
+                            <p class="progress-text">Application incomplete - Upload required documents</p>
+                        </div>
+
+                        <div class="application-actions">
+                            <button class="action-btn primary">
+                                <i class="fa fa-upload"></i> Upload Documents
+                            </button>
+                            <button class="action-btn danger">
+                                <i class="fa fa-trash"></i> Cancel
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions Section -->
+            <div class="quick-actions-section">
+                <h2>Quick Actions</h2>
+                <div class="quick-actions-grid">
+                    <div class="quick-action-card">
+                        <i class="fa fa-plus-circle"></i>
+                        <h3>Apply for New Course</h3>
+                        <p>Explore and apply for available programs</p>
+                        <button onclick="window.location.href='courses.html'">Browse Courses</button>
+                    </div>
+
+                    <div class="quick-action-card">
+                        <i class="fa fa-envelope"></i>
+                        <h3>Contact Admissions</h3>
+                        <p>Get help with your application</p>
+                        <button onclick="window.location.href='contact.html'">Contact Us</button>
+                    </div>
+
+                    <div class="quick-action-card">
+                        <i class="fa fa-file-text"></i>
+                        <h3>Application Status</h3>
+                        <p>Track your application progress</p>
+                        <button>Check Status</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="conn">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>User Links</h4>
+                        <ul>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="#">FAQs</a></li>
+                            <li><a href="#">Events</a></li>
+                        </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Activities</h4>
+                        <ul>
+                            <li><a href="#">Become a Teacher</a></li>
+                            <li><a href="#">Maintenance</a></li>
+                            <li><a href="#">Language Packs</a></li>
+                            <li><a href="#">LearnPress</a></li>
+                            <li><a href="#">Release Status</a></li>
+                        </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Recent Courses</h4>
+                        <ul>
+                            <li><a href="#">UI/UX Designer Courses</a></li>
+                            <li><a href="#">PHP Shopify Courses</a></li>
+                            <li><a href="#">Photoshop Web DESIGN</a></li>
+                            <li><a href="#">Sketch Mobile App</a></li>
+                        </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                </div>
+            </div>
+        </div>
+   </footer>
+
+   <script>
+       // Filter applications by status
+       function filterApplications(status) {
+           const cards = document.querySelectorAll('.application-card');
+           const buttons = document.querySelectorAll('.filter-btn');
+           
+           // Update active button
+           buttons.forEach(btn => btn.classList.remove('active'));
+           event.target.classList.add('active');
+           
+           // Filter cards
+           cards.forEach(card => {
+               if (status === 'all') {
+                   card.style.display = 'block';
+               } else {
+                   if (card.classList.contains(status)) {
+                       card.style.display = 'block';
+                   } else {
+                       card.style.display = 'none';
+                   }
+               }
+           });
+       }
+   </script>
+</body>
+</html>
